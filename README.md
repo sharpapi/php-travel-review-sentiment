@@ -106,6 +106,20 @@ try {
 ```
 ---
 
+## Links
+
+The endpoint behind this package is retired on 2027-06-16. Learn more about [all SharpAPI APIs](https://sharpapi.com/en/catalog) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Product Review Sentiment Checker API](https://sharpapi.com/en/catalog/ai/e-commerce/product-review-sentiment-checker)
+- [Summarize Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/summarize-text)
+- [Keywords/Tags Generator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/keywords-tags-generator)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
@@ -123,6 +137,8 @@ Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed re
 ## License
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)
+
+> **Deprecated:** the SharpAPI endpoint behind this package stops working on **2027-06-16**. Until then `analyzeTravelReviewSentiment()` keeps working and raises an `E_USER_DEPRECATED` notice. Plan a replacement before that date.
 
 The MIT License (MIT). Please see [License File](LICENSE.md) for more information.
 

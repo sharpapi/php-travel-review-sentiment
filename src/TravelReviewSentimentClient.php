@@ -30,9 +30,13 @@ class TravelReviewSentimentClient extends SharpApiClient
      * @return string Status URL for polling the job result
      * @throws GuzzleException
      * @api
+     *
+     * @deprecated The SharpAPI /tth/review_sentiment endpoint stops working on 2027-06-16.
      */
     public function analyzeTravelReviewSentiment(string $content): string
     {
+        trigger_error('analyzeTravelReviewSentiment() is deprecated: the SharpAPI /tth/review_sentiment endpoint stops working on 2027-06-16.', E_USER_DEPRECATED);
+
         $response = $this->makeRequest('POST', '/tth/review_sentiment', [
             'content' => $content
         ]);
